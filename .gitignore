@@ -1,2 +1,5 @@
 /target
 .DS_Store
+
+# Workspace builds use the umbrella Cargo.lock; standalone Cargo builds generate one.
+/Cargo.lock
